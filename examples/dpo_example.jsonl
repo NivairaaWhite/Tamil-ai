@@ -1,0 +1,3 @@
+{"prompt": "பொங்கல் என்றால் என்ன?", "chosen": "பொங்கல் தை மாதத்தில் கொண்டாடப்படும் தமிழர் அறுவடைத் திருநாள்.", "rejected": "தெரியாது."}
+{"prompt": [{"role": "user", "content": "Say hello in Tamil."}], "chosen": "வணக்கம்!", "rejected": "Hello hello hello hello hello."}
+{"prompt": "What is 2 + 2?", "chosen": "2 + 2 = 4.", "rejected": "2 + 2 = 5."}

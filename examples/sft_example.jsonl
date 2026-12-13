@@ -1,0 +1,6 @@
+{"messages": [{"role": "user", "content": "தமிழ்நாட்டின் தலைநகரம் எது?"}, {"role": "assistant", "content": "தமிழ்நாட்டின் தலைநகரம் சென்னை."}]}
+{"messages": [{"role": "user", "content": "What is the capital of Tamil Nadu?"}, {"role": "assistant", "content": "The capital of Tamil Nadu is Chennai."}]}
+{"messages": [{"role": "system", "content": "Answer in one short sentence."}, {"role": "user", "content": "காவிரி எங்கே பாய்கிறது?"}, {"role": "assistant", "content": "காவிரி கர்நாடகம் மற்றும் தமிழ்நாடு வழியாகப் பாய்கிறது."}]}
+{"messages": [{"role": "user", "content": "Translate to Tamil: Good morning."}, {"role": "assistant", "content": "காலை வணக்கம்."}]}
+{"messages": [{"role": "user", "content": "Give the city and state as JSON."}, {"role": "assistant", "content": "{\"city\": \"Coimbatore\", \"state\": \"Tamil Nadu\"}"}]}
+{"messages": [{"role": "user", "content": "வணக்கம்!"}, {"role": "assistant", "content": "வணக்கம்! உங்களுக்கு எப்படி உதவலாம்?"}, {"role": "user", "content": "இரண்டும் இரண்டும் எத்தனை?"}, {"role": "assistant", "content": "நான்கு."}]}

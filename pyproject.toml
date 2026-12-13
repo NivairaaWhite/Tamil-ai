@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tamil-ai"
+version = "0.1.0"
+description = "Tamil AI: a general-purpose, Tamil-first multimodal language model architecture with tokenizer, training, agent and serving stack"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.24",
+    "safetensors>=0.4",
+]
+
+[project.optional-dependencies]
+serve = ["fastapi>=0.110", "uvicorn>=0.27"]
+vision = ["Pillow>=10"]
+dev = ["pytest>=7", "httpx>=0.25", "fastapi>=0.110", "uvicorn>=0.27", "Pillow>=10"]
+all = ["fastapi>=0.110", "uvicorn>=0.27", "Pillow>=10"]
+
+[project.scripts]
+tamil-ai = "tamil_ai.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tamil_ai*"]
+
+[tool.setuptools.package-data]
+tamil_ai = ["data/seed/*", "serve/static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

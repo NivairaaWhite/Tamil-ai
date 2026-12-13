@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Tamil AI</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F2749'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='16' cy='8' r='2.2'/%3E%3Ccircle cx='8' cy='16' r='2.2'/%3E%3Ccircle cx='16' cy='16' r='2.2'/%3E%3Ccircle cx='24' cy='16' r='2.2'/%3E%3Ccircle cx='16' cy='24' r='2.2'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="bar">
+      <div class="brand"><span id="logo" aria-hidden="true"></span><span>Tamil AI</span></div>
+      <span class="model-chip" id="model-chip"></span>
+      <div class="bar-actions">
+        <button type="button" class="btn-text" id="new-chat"></button>
+        <button type="button" class="btn-text" id="open-settings"></button>
+      </div>
+    </header>
+
+    <main class="thread" id="thread" tabindex="-1">
+      <div class="column">
+        <section class="empty" id="empty">
+          <div class="hero-kolam" id="hero-kolam"></div>
+          <h1 class="greeting" lang="ta">வணக்கம்</h1>
+          <p class="empty-hint" id="empty-hint"></p>
+          <ul class="starters" id="starters"></ul>
+        </section>
+        <div id="turns" role="log" aria-live="polite" aria-relevant="additions text"></div>
+      </div>
+    </main>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <div class="composer-inner">
+        <div class="previews" id="previews"></div>
+        <button type="button" class="btn-text attach" id="attach" hidden></button>
+        <label class="sr" for="prompt" id="prompt-label">Message</label>
+        <textarea id="prompt" rows="1" enterkeyhint="send"></textarea>
+        <button type="submit" class="primary send" id="send"></button>
+        <button type="button" class="danger stop" id="stop"></button>
+        <input type="file" id="file" accept="image/*" multiple hidden>
+      </div>
+      <p class="disclaimer" id="disclaimer"></p>
+    </form>
+  </div>
+
+  <dialog id="settings" aria-labelledby="settings-title">
+    <form method="dialog" class="sheet">
+      <header>
+        <h2 id="settings-title"></h2>
+        <button type="submit" class="btn-text" id="close-settings"></button>
+      </header>
+      <div class="fields">
+        <div class="field"><label for="s-lang" data-t="s_lang"></label>
+          <select id="s-lang"><option value="auto"></option><option value="ta">தமிழ்</option><option value="en">English</option></select></div>
+        <div class="field"><label for="s-theme" data-t="s_theme"></label>
+          <select id="s-theme"><option value="auto"></option><option value="light"></option><option value="dark"></option></select></div>
+        <div class="field"><label for="s-key" data-t="s_key"></label>
+          <input type="password" id="s-key" autocomplete="off" spellcheck="false">
+          <small data-t="s_key_hint"></small></div>
+        <div class="field"><label for="s-temp" data-t="s_temp"></label>
+          <div class="range-row"><input type="range" id="s-temp" min="0" max="1.5" step="0.05"><output id="s-temp-out" for="s-temp"></output></div>
+          <small data-t="s_temp_hint"></small></div>
+        <div class="field"><label for="s-max" data-t="s_max"></label>
+          <input type="number" id="s-max" min="16" max="4096" step="16"></div>
+        <div class="field"><label for="s-system" data-t="s_system"></label>
+          <textarea id="s-system" spellcheck="false"></textarea></div>
+        <div class="field check"><input type="checkbox" id="s-tools"><div><label for="s-tools" data-t="s_tools"></label><br><small data-t="s_tools_hint"></small></div></div>
+        <div class="field check"><input type="checkbox" id="s-json"><div><label for="s-json" data-t="s_json"></label><br><small data-t="s_json_hint"></small></div></div>
+        <div class="field"><span class="label" data-t="s_docs"></span>
+          <button type="button" class="btn-text" id="add-docs" data-t="s_docs_btn"></button>
+          <input type="file" id="docs-file" accept=".txt,.md,text/plain,text/markdown" multiple hidden>
+          <small data-t="s_docs_hint"></small></div>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/static/kolam.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

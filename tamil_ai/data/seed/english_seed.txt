@@ -1,0 +1,31 @@
+Tamil is one of the longest-surviving classical languages in the world. It has a continuous literary tradition of more than two thousand years.
+Chennai is the capital of Tamil Nadu. It lies on the coast of the Bay of Bengal.
+The Kaveri river flows through Karnataka and Tamil Nadu and is vital for agriculture in both states.
+
+The Earth orbits the Sun once every year, and the Moon orbits the Earth.
+Water boils at one hundred degrees Celsius at sea level.
+Plants use sunlight, water and carbon dioxide to make food. This process is called photosynthesis.
+Light travels at roughly three hundred thousand kilometres per second.
+
+A computer program is a list of instructions that a computer follows.
+Here is a small Python function that adds two numbers:
+
+def add(a, b):
+    return a + b
+
+print(add(2, 3))
+
+A loop repeats a block of code. For example, this loop prints the numbers from one to five:
+
+for i in range(1, 6):
+    print(i)
+
+Machine learning is a way of teaching computers to find patterns in data instead of writing every rule by hand.
+A language model reads a sequence of words and predicts which word is likely to come next.
+Good questions are specific, and good answers are honest about what they do not know.
+
+Two plus three is five. Ten minus four is six. Five times six is thirty. Twenty divided by four is five.
+The days of the week are Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday.
+Pongal is a harvest festival celebrated by Tamil people every January.
+Students go to school in the morning, and the teacher explains the lesson.
+Kindness costs nothing, and a patient teacher can change a student's life.

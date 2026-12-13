@@ -1,0 +1,15 @@
+.git
+__pycache__
+*.pyc
+*.egg-info
+build
+dist
+tests
+docs
+examples
+configs
+run
+demo-run
+*.safetensors
+*.bin
+checkpoint.pt
